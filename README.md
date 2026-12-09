@@ -1,25 +1,21 @@
-Aspiring Data Scientist | Python Enthusiast | Excel Virtuoso 📊
+# Hi, I’m Rene.
 
-👋 Hello! I'm Rene Jacobs, a data enthusiast with an Associate Degree in Data Science from St. Petersburg College, earned with a 4.0 GPA. I'm currently pursuing a Bachelor of Science in Technology Development and Management (Data Analytics subplan) at SPC to deepen my understanding of IT systems, analytics, and project development.
+I enjoy working through questions, finding patterns in data, and building tools that make a task easier. This is where I share projects, try out ideas, and keep learning.
 
-I have a passion for turning data into actionable insights and thrive on the excitement of exploring complex datasets to uncover hidden patterns that drive decision-making.
+My background is in association management, where I worked with budgets, projects, and daily operations. That experience sparked an interest in doing more with data and eventually led me back to school.
 
-📈 Skills: Python | Jupyter | Data Visualization | Statistical Modeling | Excel | Project Management
+I earned my Bachelor of Applied Science in Technology Development and Management, with a focus on Data Analytics, from St. Petersburg College. I also work as an Infrastructure Analysis Intern at Idaho National Laboratory.
 
-🔍 Experience:
+My projects explore data analysis, statistical modeling, API data collection, and automation. I work with Python, Jupyter, SQL, and Excel.
 
-Infrastructure Analysis Intern, Idaho National Laboratory: Engineered data retrieval tools using Python, performed data cleaning and visualization, and supported IT decision-making with insightful analysis.
+Outside of work and studying, I enjoy painting and making things.
 
-Association Manager: Analyzed budgets, generated reports, supervised staff, and led multiple projects with a focus on operational efficiency and strategic planning.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/aliciarenejacobs/).
 
-🔬 Current Focus: Advancing my skills in data analysis, software integration, and statistical modeling—applying them to real-world projects like the Entity Validation System (EVS).
+## Featured projects
 
-🚀 Future Goals: To contribute to innovative, data-driven solutions that positively impact organizations and society. I’m eager to collaborate with like-minded professionals and continue growing in this exciting field.
-
-📚 Education:
-
-Associate Degree in Data Science | St. Petersburg College | GPA: 4.0
-
-Pursuing B.S. in Technology Development and Management (Data Analytics Subplan) | St. Petersburg College | GPA: 4.0
-
-Let’s connect and explore the world of data together! Reach out for collaboration or data-driven conversations.
+| Project | Description |
+| --- | --- |
+| [Census Trade API Query Tool](https://github.com/Rene-Jacobs/Census_Trade_API_Query_Tool) | A Python tool for retrieving U.S. Census trade data, selecting query parameters, and exporting results to CSV. |
+| [DisasterScope](https://github.com/Rene-Jacobs/DisasterScope) | A Python application for collecting articles about disaster-related communications disruptions and organizing findings into Excel reports. |
+| [Predicting NFL Seasonal Wins](https://github.com/Rene-Jacobs/Predicting-NFL-Seasonal-Wins) | A statistical modeling project exploring relationships between team performance measures and season wins. |
