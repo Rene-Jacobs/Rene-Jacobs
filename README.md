@@ -18,5 +18,4 @@ Outside of work and studying, I enjoy painting and making things.
 | --- | --- |
 | [Sunbeam Harbor](https://github.com/Rene-Jacobs/Sunbeam-Harbor) | A 3D adventure game built in Godot that adjusts math difficulty based on how players solve problems on their own. The [analytics walkthrough](https://github.com/Rene-Jacobs/Sunbeam-Harbor/blob/main/docs/analytics.md) shows how hints and retries affect reported accuracy. |
 | [Census Trade API Query Tool](https://github.com/Rene-Jacobs/Census_Trade_API_Query_Tool) | A Python tool for retrieving U.S. Census trade data, selecting query parameters, and exporting results to CSV. |
-| [DisasterScope](https://github.com/Rene-Jacobs/DisasterScope) | A Python application for collecting articles about disaster-related communications disruptions and organizing findings into Excel reports. |
 | [Predicting NFL Seasonal Wins](https://github.com/Rene-Jacobs/Predicting-NFL-Seasonal-Wins) | A statistical modeling project exploring relationships between team performance measures and season wins. |
